@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Motor de Busca Científica</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header>
+    <div class="header-content">
+      <h1>Motor de Busca Científica</h1>
+      <p class="subtitle">Pesquise livros acadêmicos diretamente na base de dados do Google Books</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="search-section">
+      <div class="search-box">
+        <input type="text" id="searchInput"
+          placeholder="Digite um tema (ex: Engenharia de Software, Inteligência Artificial...)" autocomplete="off" />
+        <button id="searchBtn" onclick="buscar()">
+          <span id="btnText">Pesquisar</span>
+          <span id="btnSpinner" class="spinner hidden"></span>
+        </button>
+      </div>
+    </section>
+
+    <section id="resultSection" class="hidden">
+      <div id="stats" class="stats-bar"></div>
+      <div id="resultados" class="grid"></div>
+    </section>
+
+    <div id="emptyState" class="empty-state hidden">
+      <p>📚 Nenhum resultado encontrado. Tente outro termo.</p>
+    </div>
+
+    <div id="errorState" class="error-state hidden">
+      <p id="errorText">⚠️ Erro ao buscar dados. Verifique sua conexão e tente novamente.</p>
+    </div>
+  </main>
+
+  <footer>
+    <p>Dados fornecidos pela <strong>Google Books API</strong> &bull; Projeto Acadêmico</p>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+
+</html>
